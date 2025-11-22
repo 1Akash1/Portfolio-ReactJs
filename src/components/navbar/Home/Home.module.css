@@ -1,0 +1,139 @@
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #000;
+  padding: 60px 80px;
+  color: white;
+  flex-wrap: wrap;
+  transition: all 0.3s ease;
+}
+
+/* ---------- Left Section ---------- */
+.left {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profilePic {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #61dafb, #5ab8d3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 30px rgba(97, 218, 251, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profilePic:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(97, 218, 251, 0.6);
+}
+
+.reactLogo {
+  width: 70%;
+  animation: spin 10s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ---------- Right Section ---------- */
+.right {
+  flex: 1;
+  min-width: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome {
+  text-align: left;
+  max-width: 600px;
+}
+
+.welcomeHeader {
+  font-size: 58px;
+  font-weight: 700;
+  color: #61dafb;
+  margin-bottom: 20px;
+}
+
+.intro {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.name {
+  color: #61dafb;
+  font-weight: 600;
+}
+
+.description {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-top: 15px;
+  color: #dcdcdc;
+}
+
+.highlight {
+  color: #5ab8d3;
+  font-weight: 600;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 981px) {
+  .home {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .profilePic {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 30px;
+  }
+
+  .reactLogo {
+    width: 75%;
+  }
+
+  .welcomeHeader {
+    font-size: 44px;
+  }
+
+  .intro {
+    font-size: 24px;
+  }
+
+  .description {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcomeHeader {
+    font-size: 36px;
+  }
+
+  .intro {
+    font-size: 20px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+}

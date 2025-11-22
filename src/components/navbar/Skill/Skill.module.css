@@ -1,0 +1,20 @@
+.Skill{
+    padding:20px 60px 60px 60px;
+    background-color: #091435;
+}
+.Header{
+    font-size: 54px;
+}
+.SkillList{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+@media(max-width:761px){
+    .CardLayout{
+        width: 100%;
+    }
+    .Skill{
+        padding: 20px;
+    }
+}

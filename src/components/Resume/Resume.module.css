@@ -1,0 +1,98 @@
+.resumeSection {
+  padding: 60px 80px;
+  background: linear-gradient(135deg, #1f0329, #3b065f);
+  color: white;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Header */
+.header {
+  font-size: 54px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffb6ff;
+}
+
+/* Subtext */
+.description {
+  font-size: 18px;
+  color: #ddd;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  line-height: 1.6;
+}
+
+/* Resume Image Block */
+.resumeBlock {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.resumeImage {
+  width: 50%;
+  max-width: 700px;
+  border-radius: 12px;
+  border: 3px solid #ffb6ff;
+  box-shadow: 0 0 25px rgba(255, 182, 255, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resumeImage:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgba(255, 182, 255, 0.6);
+}
+
+/* Download Button */
+.buttonContainer {
+  margin-top: 30px;
+}
+
+.downloadBtn {
+  display: inline-block;
+  background-color: #ffb6ff;
+  color: #1f0329;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.downloadBtn:hover {
+  background-color: #f8c0ff;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(255, 182, 255, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .resumeImage {
+    width: 80%;
+  }
+
+  .header {
+    font-size: 44px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .resumeSection {
+    padding: 40px 20px;
+  }
+
+  .resumeImage {
+    width: 100%;
+  }
+
+  .header {
+    font-size: 36px;
+  }
+}

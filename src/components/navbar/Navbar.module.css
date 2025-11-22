@@ -1,0 +1,149 @@
+.navbar {
+  background-color: rgb(63, 63, 63);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  padding: 10px 40px;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Left Side Layout */
+.leftSideview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+}
+
+.leftNav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoimage {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.leftNav h1 {
+  color: #61dafb;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Hamburger Icon */
+.hamburgerIcon {
+  width: 28px;
+  height: 28px;
+  display: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.hamburgerIcon:hover {
+  transform: rotate(90deg);
+}
+
+/* Right Side (Navigation Links) */
+.rightSide {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 25px;
+  font-size: 20px;
+  padding-right: 20px;
+  transition: all 0.3s ease;
+}
+
+.options {
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.options:hover {
+  background-color: #167d9a;
+  transform: scale(1.05);
+}
+
+.selectedOption {
+  background-color: #61dafb;
+  color: black;
+  font-weight: 700;
+  box-shadow: 0 0 10px rgba(97, 218, 251, 0.5);
+}
+
+/* 🔹 Mobile / Tablet Responsive Design */
+@media (max-width: 981px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+
+  .leftSideview {
+    width: 100%;
+  }
+
+  .leftNav {
+    padding: 0;
+  }
+
+  .hamburgerIcon {
+    display: flex;
+  }
+
+  .rightSide {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    background-color: rgb(50, 50, 50);
+    border-radius: 8px;
+    margin-top: 10px;
+    padding: 10px 0;
+    animation: slideDown 0.3s ease;
+  }
+
+  .options {
+    width: 100%;
+    padding: 12px 20px;
+    text-align: left;
+    border-radius: 0;
+  }
+}
+
+/* 🔹 Small Screens */
+@media (max-width: 480px) {
+  .leftNav h1 {
+    font-size: 22px;
+  }
+
+  .logoimage {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* 🔸 Animation for mobile dropdown */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
